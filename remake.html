@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website Site</title>
+
+    <!-- Bootstrap CSS -->
+    <link 
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+      rel="stylesheet" 
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+      crossorigin="anonymous"
+    >
+
+    <!-- Bootstrap JS -->
+    <script 
+      defer 
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+      crossorigin="anonymous"
+    ></script>
+
+    <style>
+      body {
+        background-color: #008000; /* green background like your original */
+        color: white;
+        padding: 20px;
+      }
+      caption {
+        caption-side: top;
+        color: yellow;
+        font-weight: bold;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+      }
+      th:nth-child(1) { background-color: hotpink; }
+      th:nth-child(2) { background-color: maroon; }
+      th:nth-child(3) { background-color: orange; }
+      tr:nth-child(even) { background-color: lavender; color: black; }
+    </style>
+  </head>
+
+  <body>
+    <div class="container mt-5">
+      <table class="table table-bordered text-center align-middle border-info">
+        <caption>STUDENT REPORT</caption>
+        <thead>
+          <tr>
+            <th>ROLL NO</th>
+            <th>NAME</th>
+            <th>AGE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01</td>
+            <td>JOHN</td>
+            <td>20</td>
+          </tr>
+          <tr>
+            <td>02</td>
+            <td>KEN</td>
+            <td>22</td>
+          </tr>
+          <tr>
+            <td>03</td>
+            <td>TOMM</td>
+            <td>36</td>
+          </tr>
+          <tr>
+            <td>04</td>
+            <td>KENTH</td>
+            <td>40</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
